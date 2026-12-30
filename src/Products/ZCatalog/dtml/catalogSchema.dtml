@@ -47,7 +47,7 @@
                 </td>
                 <td class="zmi-object-name text-nowrap">
                     <label for="&dtml-sequence-item;" class="form-check-label my-0">&dtml-sequence-item;</label>
-                </td>   
+                </td>
             </tr>
             <dtml-if sequence-end>
                 </tbody>
