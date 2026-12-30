@@ -47,7 +47,8 @@
 			<label for="modified" class="form-label col-sm-3 col-md-2">modified:</label>
 			<div class="form-inline col-sm-9 col-md-10">
 				<div class="input-group px-0 col-12" id="modified">
-					<select id="obj_mspec" name="obj_mspec" class="input-group-prepend form-control col-4 col-md-3">
+					<select id="obj_mspec" name="obj_mspec"
+						class="input-group-prepend form-control col-4 col-md-3 ps-3">
 						<option value="&lt;"> before</option>
 						<option value="&gt;"> after</option>
 					</select>

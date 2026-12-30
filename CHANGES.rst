@@ -4,10 +4,11 @@ Changelog
 7.5 (unreleased)
 ----------------
 
-
 - Add support for Python 3.15.
 
 - Drop support for Python 3.10.
+
+- Minor ui improvements
 
 7.4 (2026-08-20)
 ----------------
