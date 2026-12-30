@@ -160,11 +160,6 @@
 //-->
 </script>
 
-
-
-//-->
-</script>
-
 <style>
     /* OBJECT CLASS ZCatalog: Neutralize Zope Overwrites of zmi.base.css, L891 */
     @media (min-width: 577px) {

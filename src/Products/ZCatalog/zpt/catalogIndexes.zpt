@@ -48,7 +48,7 @@
                         <thead class="thead-light" tal:attributes="class python:'thead-light sorted_%s'%(request.get('rkey',''))">
                             <tr>
                                 <th scope="col" class="zmi-object-check text-right text-nowrap">
-                                    <input type="checkbox" id="checkAll" onclick="checkbox_all();" />
+                                    <input type="checkbox" id="checkAll" title="Select All" onclick="checkbox_all();" />
                                 </th>
                                 <th scope="col" class="zmi-object-id">
                                     <a title="Sort Ascending by Name"
